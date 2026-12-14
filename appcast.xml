@@ -4,6 +4,21 @@
         <title>Dropover</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 14 Dec 2026 10:01:30 +0100</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://drop.delcedo.com/Drop-my-files_v1.0_b23.zip" length="3423291" type="application/octet-stream" sparkle:edSignature="S2fUfwsKxUr3HEdAkqYx4bTzH8wD5+kep6ZnQSRN98NqOkj7fFTd3zNtRz3wp95mnFsWhS5ZfcQnSsanvUe/BA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://drop.delcedo.com/Drop-my-files23-22.delta" sparkle:deltaFrom="22" length="202110" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JRxOPw3TiFNdo7DwFjjODoV3JbPT/gB27DIerZoNoIJItXCc6IrHGa1fQXV4jdmo3ATDZ2VcaxmPKMor6ruPAQ=="/>
+                <enclosure url="https://drop.delcedo.com/Drop-my-files23-21.delta" sparkle:deltaFrom="21" length="201834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E2Sosv2DIdyw2/+lScSpVIT1AjNwvn/67/FIgjp/nldcGqkOYvrUrBIHXhq1ZRMablbLPaFa97w7tbtoPGUqBg=="/>
+                <enclosure url="https://drop.delcedo.com/Drop-my-files23-20.delta" sparkle:deltaFrom="20" length="202130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HCNgxR198Xsd6Gouu8ca2wFv6brztHGOx9jMBM7YrWM0paBUzUww0D2/oDvME45VDpGUR4T3mhQDVfY8SZ3tCQ=="/>
+                <enclosure url="https://drop.delcedo.com/Drop-my-files23-19.delta" sparkle:deltaFrom="19" length="202046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bteV7hi9HEF3vxBkbQJQtDPem+f5kyVCdmbV4HkGY1VIHe1+V6CzYyfejFqbzrLSri5bgcuOGALZ9BRha3N2DA=="/>
+                <enclosure url="https://drop.delcedo.com/Drop-my-files23-18.delta" sparkle:deltaFrom="18" length="202998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yy9KDSb4BmPonAug1DY9cktW2V46mAVe0AJu0uqoMceYi/JxXtqLtf3TGq6EaaU02dyJVzFJdDJiFt6sxobOCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 23 Apr 2026 21:10:20 +0200</pubDate>
             <sparkle:version>22</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -30,21 +45,6 @@
                 <enclosure url="https://drop.delcedo.com/Drop-my-files21-18.delta" sparkle:deltaFrom="18" length="11282" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FMVilQHIp9mLp95jnY+O4ilcK5lBjaBJtNsMTE3a1CwEkuNiVPIn2YfpJYz9kmUBpMOUKi/YDPmv1uu3bxWzBQ=="/>
                 <enclosure url="https://drop.delcedo.com/Drop-my-files21-17.delta" sparkle:deltaFrom="17" length="11254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1bJsFp7MXmXudMSEBe4LwjdLp+xmquu+YOAmHxQs0priDdTw20SCVCRe7k0zFJZ4btAprBHH+zZMDfOcs7kOAg=="/>
                 <enclosure url="https://drop.delcedo.com/Drop-my-files21-16.delta" sparkle:deltaFrom="16" length="13418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s/9WNBjRjliPaKMQSa2u3oBjjBsgJfRi+bduj3uhvxJP0xpMNEX71JwBXNqEBdP239CcOnolOXbbdPqrtfEaAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 23 Apr 2026 21:03:58 +0200</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
-            <enclosure url="https://drop.delcedo.com/Drop-my-files_v1.0_b20.zip" length="3387155" type="application/octet-stream" sparkle:edSignature="yiE5GsjJ7gEc+0EUK81ruTcAjVehBUVJyX1aXqNYWRYn8z+KCYZEG64UlrSy5xRNa+0yENslXOxLjUKB5sbRBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://drop.delcedo.com/Drop-my-files20-19.delta" sparkle:deltaFrom="19" length="11454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8rX8KPSDqvGU6t3ecVp0iHfl0vN4SAWQWGvFmVSB/ayh4/WeOKbC9YLNBsH9DylZL6LdGLbRzUVKuVC5vKmeBg=="/>
-                <enclosure url="https://drop.delcedo.com/Drop-my-files20-18.delta" sparkle:deltaFrom="18" length="11946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eU9+UnZF5XVkb2AZlvTjviTAZgqj1SVXSCK2PZAhMueTvhrI8v+hsVzlb9cb/9ogOELNWVqd0Lu+Zzxp5X1aBQ=="/>
-                <enclosure url="https://drop.delcedo.com/Drop-my-files20-17.delta" sparkle:deltaFrom="17" length="11874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CR32Ctoy99sIs0dG6U48hR7PhVzIXfkXA8QyKp63zHNX08IBE6mUDlf9reaazicElFtvY/p5zTwa3CGgJQ6SCg=="/>
-                <enclosure url="https://drop.delcedo.com/Drop-my-files20-16.delta" sparkle:deltaFrom="16" length="13206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="659/1xmuScb/HWknNKa/XjEVl7ytkJL1VcOhOGLfIFbg52c0RnWSj81efNrb6qgkEOIqVnaAae0kU4FNdQEVAA=="/>
-                <enclosure url="https://drop.delcedo.com/Drop-my-files20-15.delta" sparkle:deltaFrom="15" length="99086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7o9+cZSKscF5a0n2XPDF/XAjAuwGkg8BoYqlmKzlO4EQGidsJRkAFwV5tXCPLsh5T316R0AgoD9lnqUHsKmsBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
